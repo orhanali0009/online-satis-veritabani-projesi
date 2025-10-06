@@ -66,5 +66,5 @@ Techcareer SQL Summer Camp Participant
 ## 🔗 Project Repository
 
 You can access all project files here:  
-👉 [Online Sales Database Project on GitHub](https://github.com/orhanali0009/online-sales-database-project)
+👉 [Online Sales Database Project on GitHub](https://https://github.com/orhanali0009/online-sales-database-project)
 
